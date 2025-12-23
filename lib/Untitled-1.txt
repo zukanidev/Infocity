@@ -1,0 +1,18 @@
+lib/
+├── main.dart
+├── screens/
+│   ├── home_screen.dart
+│   ├── denuncia_screen.dart
+│   ├── evento_screen.dart
+│   └── promocao_screen.dart
+├── widgets/
+│   ├── mapa_widget.dart
+│   ├── filtro_menu.dart
+│   └── marcador_custom.dart
+├── models/
+│   ├── denuncia.dart
+│   ├── evento.dart
+│   └── promocao.dart
+└── services/
+    ├── google_maps_service.dart
+    └── api_service.dart
